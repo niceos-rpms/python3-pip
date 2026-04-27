@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "pip-25.3.tar.gz",
+      "gost12": "9c348b504fcd921d2cb580e3fbc64a4cea3980ac1182fb4c7d3c70dc0e039e97",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "pip-25.3.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/source/p/pip/pip-25.3.tar.gz",
+      "sha256": "8d0538dbbd7babbd207f261ed969c65de439f6bc9e5dbd3b3b9a77f25d95f343",
+      "size": 1803014,
+      "token": "https://files.pythonhosted.org/packages/source/p/pip/pip-25.3.tar.gz",
+      "wanted": "pip-25.3.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-pip",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "25.3-1",
+    "name": "python3-pip",
+    "release": "1",
+    "version": "25.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-pip.spec",
+    "gost12": "dc00a4bdd69715f7303a4c3f247fd5da18e15e809a75fa159f8c6ef26531ea7f",
+    "preprocessed_sha256": "da44d02a658d7e8eeaa636189c926160be2bccf8ab39a8fc709d80474ae0c1a7",
+    "sha256": "26de616777ee69ae6bdb05b7ac55771d27ae968abac776e9f7163c65733b4ebe"
+  }
+}

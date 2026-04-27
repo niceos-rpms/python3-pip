@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pip/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-pip",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pip"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "25.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "26de616777ee69ae6bdb05b7ac55771d27ae968abac776e9f7163c65733b4ebe"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "107472bdf1bbc11158126b7ed6a5d244c7f97abbfe5c3ceb39cb22434043eabb"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pip@25.3-1",
+      "type": "library",
+      "version": "25.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8d0538dbbd7babbd207f261ed969c65de439f6bc9e5dbd3b3b9a77f25d95f343"
+        }
+      ],
+      "name": "pip-25.3.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/source/p/pip/pip-25.3.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pip-25.3.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "pip",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-pip"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pip"
+        }
+      ],
+      "purl": "pkg:pypi/pip@25.3",
+      "type": "library",
+      "version": "25.3"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pip/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-pip",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pip"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "25.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "26de616777ee69ae6bdb05b7ac55771d27ae968abac776e9f7163c65733b4ebe"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "107472bdf1bbc11158126b7ed6a5d244c7f97abbfe5c3ceb39cb22434043eabb"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pip@25.3-1",
+      "type": "library",
+      "version": "25.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
